@@ -12,4 +12,5 @@
 - Can add tags to lectures
 - Can create a link for sharing lectures
 
-- (extra feature) record video
+# extra feature
+- record video
