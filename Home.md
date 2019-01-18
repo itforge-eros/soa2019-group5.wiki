@@ -1,5 +1,5 @@
 # Welcome to Recture wiki page. _(CNN-9102)_
-### Recture is a realtime lecturer's voice to text and auto summarise the main idea. 🎤💬📝
+### Recture is a real-time lecturer's voice to text and auto summarise the main idea. 🎤💬📝
 
 ## Pain Points
 * We have recorded many lectures' voice memos but We didn’t have any time to summarize them all.
@@ -11,3 +11,5 @@
 - View lecture content via a website
 - Can add tags lectures
 - Can create a link for sharing lectures
+
+- (extra feature) record video
