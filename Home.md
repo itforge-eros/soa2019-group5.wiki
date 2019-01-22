@@ -1,5 +1,5 @@
-# Welcome to Recture wiki page. _(CNN-9102)_
-### Recture is a real-time lecturer's voice to text and auto summarise the main idea. 🎤💬📝
+# Welcome to Lectio wiki page. _(CNN-9102)_
+### Lectio is a real-time lecturer's voice to text and auto summarise the main idea. 🎤💬📝
 
 ## Pain Points
 * We have recorded many lectures' voice memos but We didn’t have any time to summarise them all.
