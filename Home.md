@@ -17,4 +17,5 @@
 - Export to Word and PDF format
 
 # Extra feature
-- record video
+- Record video
+- Search video frame with keywords
