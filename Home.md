@@ -17,6 +17,6 @@
 - Converts speech to text.
 - Exports to Word and PDF documents.
 
-# Extra feature
+# Extra features
 - Record video
-- Search video frame with keywords
+- Search video frames with keywords
