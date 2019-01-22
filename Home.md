@@ -6,8 +6,8 @@
 * We also don't have time to summarise them.
 
 # Features
-- Transform lecturer’s voice to text
-- Extract or summarise only an important content  from the one lecture (NLP)
+- Transcribe speech to text in real time.
+- Extract or summarise only important content from each lecture (NLP).
 - Export to Word and PDF format
 - View lecture content via a website
 - Can add tags to lectures
