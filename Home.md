@@ -12,5 +12,9 @@
 - Can add tags to lectures
 - Can create a link for sharing lectures
 
+# Core features
+- Convert speech to text
+- Export to Word and PDF format
+
 # Extra feature
 - record video
