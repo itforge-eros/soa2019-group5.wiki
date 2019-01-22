@@ -2,7 +2,8 @@
 ### Lectio is a real-time speech-to-text transcriber that has an ability to automatically summarise main ideas. 🎤💬📝
 
 ## Pain Points
-* We have recorded many lectures' voice memos but We didn’t have any time to summarise them all.
+* We record so many lectures in hope that we would play them back one day, but that's far from reality.
+* We also don't have time to summarise them.
 
 # Features
 - Transform lecturer’s voice to text
