@@ -1,5 +1,5 @@
 # Welcome to Lectio wiki page. _(CNN-9102)_
-### Lectio is a real-time speech-to-text transcription tool that has an ability to automatically summarise main ideas. 🎤💬📝
+### Lectio is a real-time speech-to-text transcription tool with a superpower to automatically summarise main ideas. 🎤💬📝
 
 ## Pain Points
 * We record so many voice memos during lecture classes in hope that we would play them back one day, but that's far from reality.
