@@ -20,3 +20,7 @@
 # Extra features
 - Record videos
 - Search video frames with keywords
+
+# Userflow
+
+See: ![Userflow](https://kavinvin.s3-ap-southeast-1.amazonaws.com/soa-userflow-1548685306.png)
