@@ -23,4 +23,5 @@
 
 # User flow
 
-![User flow](https://kavinvin.s3-ap-southeast-1.amazonaws.com/soa-userflow-1548685306.png)
+![User flow]lucidchart.com/publicSegments/view/70d1e2cf-0f9f-4ff0-a68d-f3ad29418b3c/image.png
+![UI flow](https://kavinvin.s3-ap-southeast-1.amazonaws.com/soa-userflow-1548685306.png)
