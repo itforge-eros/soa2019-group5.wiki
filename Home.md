@@ -21,6 +21,10 @@
 - Record videos
 - Search video frames with keywords
 
+# Architecture
+
+![Architecture](https://www.lucidchart.com/publicSegments/view/3d02f8b4-cb99-4c56-a2fb-704bdd7c784b/image.png)
+
 # User flow
 
 ![User flow](https://lucidchart.com/publicSegments/view/70d1e2cf-0f9f-4ff0-a68d-f3ad29418b3c/image.png)
