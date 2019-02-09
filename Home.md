@@ -11,11 +11,11 @@
 - Export to Word and PDF documents.
 - Support lecture tags.
 - Support sharing via links.
-- User can access lecture content on-line.
+- User can access lectures content across the web.
 
 # Core features
-- Convert speech to text.
-- Export to Word and PDF documents.
+- Convert lecturer's speech to text.
+- Export to both Word (.docx) and PDF documents.
 
 # Extra features
 - Record videos 📹
