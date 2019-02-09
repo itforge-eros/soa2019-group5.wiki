@@ -1,7 +1,7 @@
 # Welcome to Lectio wiki page. _(CNN-9102)_
 ### Lectio is a real-time speech-to-text transcription tool with a superpower to automatically summarise main ideas. 🎤💬📝
 
-## Pain Points
+# Pain Points
 * We record so many voice memos during lecture classes in hope that we would play them back one day, but that's far from reality.
 * We also don't have time to summarise them.
 
@@ -20,10 +20,3 @@
 # Extra features
 - Record videos
 - Search video frames with keywords
-
-# Architecture
-
-![Architecture](https://www.lucidchart.com/publicSegments/view/11a87e08-88d4-4726-b346-4f21c6bac7d9/image.png)
-
-## Services
-* **Memo Service** - a service which collects memo data. It streams audio data from client to **Summary Service** asynchronously.
