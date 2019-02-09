@@ -18,6 +18,6 @@
 - Export to Word and PDF documents.
 
 # Extra features
-- Record videos
-- Search video frames with keywords
+- Record videos 📹
+- Search video frames with keywords 🎞
 
