@@ -25,7 +25,8 @@
 
 ![Architecture](https://www.lucidchart.com/publicSegments/view/11a87e08-88d4-4726-b346-4f21c6bac7d9/image.png)
 
-## Services
+## Service
+* Memo Service เป็นบริการที่ทาหน้าที่จัดเก็บข้อมูลบันทึก (Memo)
 
 # User flow
 
