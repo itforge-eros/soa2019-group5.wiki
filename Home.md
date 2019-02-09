@@ -26,7 +26,7 @@
 ![Architecture](https://www.lucidchart.com/publicSegments/view/11a87e08-88d4-4726-b346-4f21c6bac7d9/image.png)
 
 ## Services
-* Memo Service เป็นบริการที่ทาหน้าที่จัดเก็บข้อมูลบันทึก (Memo) และยังรองรับการ stream ข้อมูลเสียงจากฝั่งเครื่องลูกข่ายเพื่อแปลงเป็นคำพูด ซึ่งทุกๆครั้งที่จะสรุปสาระสำคัญจากบันทึก บริการนี้จะส่งข้อมูลให้ Summary Service แบบ async
+* **Memo Service** - a service which collects memo data. It streams audio data from client to **Summary Service** asynchronously.
 
 # User flow
 
