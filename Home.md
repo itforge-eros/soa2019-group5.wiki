@@ -3,6 +3,7 @@
 
 # Pain Points
 * We record so many voice memos during lecture classes in the hope that we would play them back one day, but that's far from reality.
+* There's a lot of lecture that goes by unorganized and hard to use.
 * We also don't have time to summarise them.
 
 # Features
