@@ -5,4 +5,4 @@
 ## Services
 * **Memo Service** - Stores memos and accepts live streams of voice data from clients. The voice stream is then transcribed into texts. When a summary of the memos is requested, the service then sends required data to *Summary Service* asynchronously. Memo Service uses MongoDB as a database because it can accept data as streams.
 * **Summary Service** - Utilises deep learning to summarise ideas from memos. Summaries are returned to *Memo Service* asynchronously. This service doesn't store states, hence the absence of databases.
-* **Elastic Search** - นำมาใช้ทำ Full Text Search หาบันทึกโดยใช้เพียงเสี้ยวของคำพูดในบันทึกนั้นๆ
+* **Elastic Search** - Finds memos by spoken words in recorded voices, using full-text search techniques.
