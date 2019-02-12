@@ -8,8 +8,8 @@
 
 ### Example Request and Response
 `POST /memos` with an empty body. 
-Successful Response: `201 Created` with header `Location: ` links to created memo url. See [this page](./Flow:-Search-Memo).  
-Failed Response: 
+**Expected Response**: `201 Created` with header `Location: ` links to created memo url. See [this page](./Flow:-Search-Memo).  
+**Failed Response:** 
 ```json
 {
   "message": "An error occurred. Please try again."
@@ -24,7 +24,7 @@ Command `recognise`:
 	"speech": "\\xa6\\xc5\\xe0\\x5e\\x86\\xce\\x36\\x21\\xb4\\x3a\\x08\\xe1\\xae\\xe3\\x2a\\xd3"
 }
 ```
-Expected Response:
+**Expected Response**:
 ```json
 {
 	"text": "hello how are you"
@@ -41,7 +41,7 @@ Update any payload in memo e.g. tags, content, title
 	}
 }
 ```
-Expected Response:
+**Expected Response**:
 ```json
 
 ```
