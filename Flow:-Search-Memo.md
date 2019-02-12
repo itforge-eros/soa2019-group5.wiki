@@ -3,11 +3,11 @@
 
 ## Acceptance Criteria
 `GET /search/memos` Optional query param: `q` is a keyword to search memos by content e.g. tags, title, text.
-* If no query param is given, the response will be all memos created by a requested user.
+* If no query param is given, the response will be all memos created by a requested user. If user has not created any
+memos, the response will be `[]` (empty list).
 ### Example Request and Response
 
-Request: `GET /search/memos`
-Expected Result:
+`GET /search/memos`
 ```json
 [
   {
@@ -37,7 +37,7 @@ Expected Result:
 ]
 ```
 
-Request: `GET /search/memos?q=deep`
+`GET /search/memos?q=deep`
 ```json
   {
     "id": "d3195cc1-db5b-415d-8526-fcfed80850dd",
