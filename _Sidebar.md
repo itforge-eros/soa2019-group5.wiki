@@ -1,6 +1,6 @@
   * [Home](./Home)
   * [Architecture](./Architecture)
   * [User Flow](./User-Flow)
-    * [Command line modifiers](./Usage%3A-Command-line-modifiers)
+    * [Flow: Search Memo](./Flow:-Search-Memo)
     * [Default mode (enquire)](./Usage%3A-Default-mode-(enquire))
     * [Tutorial mode](./Usage%3A-Tutorial-mode)
