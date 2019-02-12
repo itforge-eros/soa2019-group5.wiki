@@ -8,8 +8,7 @@
 
 ### Example Request and Response
 `POST /memos` with an empty body. 
-Successful Response: `201 Created` with header `Location: ` links to created memo url.  
-See [this page](./Flow:-Search-Memo).  
+Successful Response: `201 Created` with header `Location: ` links to created memo url. See [this page](./Flow:-Search-Memo).  
 Failed Response: 
 ```json
 {
