@@ -2,7 +2,7 @@
 ![Search-Memo](https://cdn.pbrd.co/images/I0Ngrkc.png)
 
 ## Acceptance Criteria
-`GET /search/memos` See [this page](./Flow:-Search-Memo). 
+`GET /search/memos` See [this page](./Flow:-Search-Memo).  
 `POST /memos` When user tap create a new memo (+ button), client will send `POST` to `/memos` first to create an empty memo. Then the server will response a `201 Created` with an URL to a created memo.
 `WebSocket /memos/:id/speech` is a WebSocket endpoint to accept streaming audio binary for speech recognition and modify data in a memo.
 
