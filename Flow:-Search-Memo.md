@@ -1,5 +1,5 @@
 # Flow: Search Memo
-![Search-Memo](https://pasteboard.co/I0N7b3K.png)
+![Search-Memo](https://cdn.pbrd.co/images/I0N7b3K.png)
 
 ## Acceptance Criteria
 `GET /search/memos` Optional query param: `q` is a keyword to search memos by content.
