@@ -1,5 +1,5 @@
 # Flow: Search Memo
-![Search-Memo](https://www.lucidchart.com/publicSegments/view/82f612c4-6a6e-47d0-b261-f30b936440a0/image.png)
+![Search-Memo](https://www.lucidchart.com/publicSegments/view/c406f5aa-c376-482a-a6e4-4f80108c07d4/image.png)
 
 ## Acceptance Criteria
 `GET /search/memos` Optional query param: `q` is a keyword to search memos by content.
