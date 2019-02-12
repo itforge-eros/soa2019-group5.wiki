@@ -3,8 +3,45 @@
 
 ## Acceptance Criteria
 `GET /search/memos` See [this page](./Flow:-Search-Memo).
-`POST /memos` When user tap create a new memo (+ button), client will send `POST` to `/memos` first to create an empty memo. Then the server will response an `201 Created` with an url to 
-`WebSocket /memos/:id/speech` is an websocket endpoint to accept streaming audio binary for speech recognition.
-### Example Request and Response
+`POST /memos` When user tap create a new memo (+ button), client will send `POST` to `/memos` first to create an empty memo. Then the server will response a `201 Created` with an URL to a created memo.
+`WebSocket /memos/:id/speech` is a WebSocket endpoint to accept streaming audio binary for speech recognition and modify data in a memo.
 
-Request: 
+### Example Request and Response
+`POST /memos` with an empty body. 
+Successful Response: `201 Created` with header `Location: ` links to created memo url. See [this page](./Flow:-Search-Memo)
+Failed Response: 
+```json
+{
+  "message": "An error occurred. Please try again."
+}
+```
+
+### WebSocket `wss://memos/:id/speech`
+Command `recognise`:
+```json
+{ 
+	"command": "recognise",
+	"speech": "\\xa6\\xc5\\xe0\\x5e\\x86\\xce\\x36\\x21\\xb4\\x3a\\x08\\xe1\\xae\\xe3\\x2a\\xd3"
+}
+```
+Expected Response:
+```json
+{
+	"text": "hello how are you"
+}
+```
+
+Command `update`:
+Update any payload in memo e.g. tags, content, title
+```json
+{
+	"command": "update",
+	"payload": {
+		"tags" : ["datasci", "deep learning"]
+	}
+}
+```
+Expected Response:
+```json
+
+```
