@@ -2,5 +2,5 @@
   * [Architecture](./Architecture)
   * [User Flow](./User-Flow)
     * [Flow: Search Memo](./Flow:-Search-Memo)
-    * [Default mode (enquire)](./Usage%3A-Default-mode-(enquire))
+    * [Flow: Record Memo](./Flow:-Record-Memo)
     * [Tutorial mode](./Usage%3A-Tutorial-mode)
