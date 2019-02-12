@@ -17,21 +17,21 @@
 ```
 
 ## WebSocket `wss://memos/:id/speech`
-### Command `recognise`: `speech` is a binary data which represent audio content.
+**Command** `recognise`: `speech` is a binary data which represent audio content.
 ```json
 { 
 	"command": "recognise",
 	"speech": "\\xa6\\xc5\\xe0\\x5e\\x86\\xce\\x36\\x21\\xb4\\x3a\\x08\\xe1\\xae\\xe3\\x2a\\xd3"
 }
 ```
-**Expected Response**:
+Expected Response:
 ```json
 {
 	"text": "hello how are you"
 }
 ```
 
-### Command `update`: 
+**Command** `update`: 
 Update any payload in memo e.g. tags, content, title
 ```json
 {
@@ -41,7 +41,7 @@ Update any payload in memo e.g. tags, content, title
 	}
 }
 ```
-**Expected Response**:
+Expected Response:
 ```json
 
 ```
