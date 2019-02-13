@@ -1,6 +1,6 @@
 # Architecture
 
-![Architecture](https://www.lucidchart.com/publicSegments/view/11a87e08-88d4-4726-b346-4f21c6bac7d9/image.png)
+![Architecture](https://kavinvin.s3-ap-southeast-1.amazonaws.com/pb-nzoa10GTTq-1550048157.png)
 
 ## Services
 * **Memo Service** - Stores memos and accepts live streams of voice data from clients. The voice stream is then transcribed into texts. When a summary of the memos is requested, the service then sends required data to *Summary Service* asynchronously. Memo Service uses MongoDB as a database because it can accept data as streams.
