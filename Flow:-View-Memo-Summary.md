@@ -5,6 +5,7 @@
 ### Example Request and Response
 
 Request `GET /memos/0c11b474-efec-4293-a6e0-0b837913c010`
+
 Expected Result:
 ```json
 {

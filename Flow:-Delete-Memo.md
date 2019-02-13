@@ -5,6 +5,7 @@
 ### Example Request and Response
 
 Request `DELETE /memos/d3195cc1-db5b-415d-8526-fcfed80850dd`
+
 Expect Result:
 ```json
 {
