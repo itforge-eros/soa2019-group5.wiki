@@ -5,3 +5,4 @@
     * [Flow: Record Memo](./Flow:-Record-Memo)
     * [Flow: Delete Memo](./Flow:-Delete-Memo)
     * [Flow: View Memo Summary](./Flow:-View-Memo-Summary)
+    * [Flow: Edit Tags](./Flow:-Edit-Tags)
