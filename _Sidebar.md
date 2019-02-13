@@ -3,4 +3,4 @@
   * [User Flow](./User-Flow)
     * [Flow: Search Memo](./Flow:-Search-Memo)
     * [Flow: Record Memo](./Flow:-Record-Memo)
-    * [Tutorial mode](./Usage%3A-Tutorial-mode)
+    * [Flow: Delete Memo](./Flow:-Delete-Memo)
