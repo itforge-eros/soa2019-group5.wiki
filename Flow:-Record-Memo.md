@@ -7,7 +7,7 @@
 
 ## Example Request and Response
 `POST /memos` with an empty body. 
-**Expected Response**: `201 Created` with header `Location: ` links to created memo url. See [this page](./Flow:-Search-Memo).  
+**Expected Response**: `201 Created` with url in `Location: ` header to the created memo url. See [this page](./Flow:-Search-Memo).  
 **Failed Response:** 
 ```json
 {
