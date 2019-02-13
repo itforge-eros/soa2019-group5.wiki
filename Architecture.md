@@ -1,5 +1,3 @@
-# Architecture
-
 ![Architecture](https://kavinvin.s3-ap-southeast-1.amazonaws.com/pb-nzoa10GTTq-1550048157.png)
 
 ## Services
