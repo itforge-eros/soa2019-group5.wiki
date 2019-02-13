@@ -1,4 +1,3 @@
-# Flow: Delete Memo
 ![Delete-Memo](https://kavinvin.s3-ap-southeast-1.amazonaws.com/pb-PofNlo3QDq-1550043359.png)
 
 ## Acceptance Criteria
