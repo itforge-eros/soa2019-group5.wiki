@@ -1,4 +1,4 @@
-![Search-Memo](https://cdn.pbrd.co/images/I0N7b3K.png)
+![Search-Memo](https://kavinvin.s3-ap-southeast-1.amazonaws.com/pb-7h4Czqo56Q-1550047959.png)
 
 ## Acceptance Criteria
 `GET /search/memos` Optional query param: `q` is a keyword to search memos by content e.g. tags, title, text.
