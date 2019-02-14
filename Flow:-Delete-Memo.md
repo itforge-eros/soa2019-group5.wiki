@@ -1,5 +1,8 @@
 ![Delete-Memo](https://kavinvin.s3-ap-southeast-1.amazonaws.com/pb-L3Mpd4jhbp-1550045413.png)
 
+## UI Flow
+![Delete](https://i.imgur.com/u3UhTcn.png)
+
 ## Acceptance Criteria
 `DELETE /memos/:id`
 ### Example Request and Response
