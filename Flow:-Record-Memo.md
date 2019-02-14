@@ -1,5 +1,8 @@
 ![Search-Memo](https://kavinvin.s3-ap-southeast-1.amazonaws.com/pb-csK3YoJLQ2-1550047900.png)
 
+## UI Flow
+![Record](https://i.imgur.com/3cJVcA3.png)
+
 ## Acceptance Criteria
 `GET /search/memos` See [this page](./Flow:-Search-Memo).  
 `POST /memos` When user tap (+) button to create a new memo, the client will send `POST` request to `/memos` to create an empty memo. Then the server will respond a `201 Created` with an URL to the created memo.  
