@@ -1,5 +1,8 @@
 ![Search-Memo](https://kavinvin.s3-ap-southeast-1.amazonaws.com/pb-7h4Czqo56Q-1550047959.png)
 
+## UI Flow
+![Search](http://s1342.photobucket.com/user/zartre/media/Github/Lectio%20-%20Search_zpsubncusfl.png.html][IMG]http://i1342.photobucket.com/albums/o779/zartre/Github/Lectio%20-%20Search_zpsubncusfl.png)
+
 ## Acceptance Criteria
 `GET /search/memos` Optional query param: `q` is a keyword to search memos by content e.g. tags, title, text.
 * If no query param is given, the response will be all memos created by a requested user. If user has not created any
