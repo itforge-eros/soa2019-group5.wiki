@@ -4,7 +4,7 @@
 ![Delete](https://i.imgur.com/u3UhTcn.png)
 
 ## Acceptance Criteria
-`DELETE /memos/:id`
+When a user is in a memo details page, the user can perform a delete action by tap on a bin icon as shown in a figure above.
 ### Example Request and Response
 
 Request `DELETE /memos/d3195cc1-db5b-415d-8526-fcfed80850dd`
