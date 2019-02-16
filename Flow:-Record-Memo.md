@@ -17,8 +17,7 @@
   "message": "Cause of the error"
 }
 ``` 
-
- 
+---- 
 `PUT /memos/:id` with body the same as memo object as describe in [this page](./Flow:-Search-Memo) to update a memo. 
 ** Expected Response** `200 OK`
 ```json
