@@ -4,12 +4,12 @@
 ![Record](https://i.imgur.com/3cJVcA3.png)
 
 ## Acceptance Criteria
-An audio is recognised by modern browser speech api, it is not necessary to recognise speech via backend.
+An audio is recognised by modern browser speech api, it is not necessary to recognise speech via backend.  
 `GET /search/memos` See [this page](./Flow:-Search-Memo) for this endpoint's acceptance criteria .  
 `POST /memos` When user tap (+) button to create a new memo, the client will send `POST` request to `/memos` to create an empty memo. Then the server will respond a `201 Created` with an URL to the created memo.  
 
 ## Example Request and Response
-`POST /memos` with an empty body. 
+`POST /memos` with an empty body.  
 **Expected Response**: `201 Created` with url in `Location: ` header to the created memo url. See [this page](./Flow:-Search-Memo).  
 **Error Response:** 
 ```json
