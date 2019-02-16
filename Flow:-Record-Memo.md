@@ -4,9 +4,9 @@
 ![Record](https://i.imgur.com/3cJVcA3.png)
 
 ## Acceptance Criteria
+An audio is recognised by modern browser speech api, it is not necessary to recognise speech via backend.
 `GET /search/memos` See [this page](./Flow:-Search-Memo) for this endpoint's acceptance criteria .  
 `POST /memos` When user tap (+) button to create a new memo, the client will send `POST` request to `/memos` to create an empty memo. Then the server will respond a `201 Created` with an URL to the created memo.  
-`WebSocket /memos/:id` is a WebSocket endpoint to accept streaming audio binary for speech recognition and modify attributes of the memo (e.g., memo name, memo tags).
 
 ## Example Request and Response
 `POST /memos` with an empty body. 
