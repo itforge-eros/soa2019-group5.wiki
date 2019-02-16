@@ -9,10 +9,16 @@
 
 Request `DELETE /memos/d3195cc1-db5b-415d-8526-fcfed80850dd`
 
-Expect Result:
+**Expect Result**:
 ```json
 {
-  "id": "d3195cc1-db5b-415d-8526-fcfed80850dd",
-  "title": "CNN with Python",
+  "message": "Deleted"
 },
 ```
+**Error Result**
+```json
+{
+  "message" : "Cause of an error"
+}
+```
+
