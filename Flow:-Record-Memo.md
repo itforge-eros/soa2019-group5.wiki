@@ -11,39 +11,24 @@
 ## Example Request and Response
 `POST /memos` with an empty body. 
 **Expected Response**: `201 Created` with url in `Location: ` header to the created memo url. See [this page](./Flow:-Search-Memo).  
-**Failed Response:** 
+**Error Response:** 
 ```json
 {
-  "message": "An error occurred. Please try again."
+  "message": "Cause of the error"
 }
-```
+``` 
 
-## WebSocket `wss://memos/:id/speech`
-**Command** `recognise`: `speech` is a binary data which represents audio content.
+ 
+`PUT /memos/:id` with body the same as memo object as describe in [this page](./Flow:-Search-Memo) to update a memo. 
+** Expected Response** `200 OK`
 ```json
 { 
-	"command": "recognise",
-	"speech": "\\xa6\\xc5\\xe0\\x5e\\x86\\xce\\x36\\x21\\xb4\\x3a\\x08\\xe1\\xae\\xe3\\x2a\\xd3"
+    "message" : "Updated"
 }
 ```
-Expected Response:
+**Error Response** 
 ```json
 {
-	"text": "hello how are you"
+	"message" : "Cause of the error"
 }
-```
-
-**Command** `update`: 
-Update any payload in memo e.g. tags, content, title
-```json
-{
-	"command": "update",
-	"payload": {
-		"tags" : ["datasci", "deep learning"]
-	}
-}
-```
-Expected Response:
-```json
-
 ```
