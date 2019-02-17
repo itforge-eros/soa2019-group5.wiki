@@ -4,12 +4,12 @@
 ![Search](https://imgur.com/E1BssuO.png)
 
 ## Acceptance Criteria
+Users can search for their recorded memo by type any keyword they want in a search field as shown by figure above.
+### Example Request and Response
+
 `GET /search/memos` Optional query param: `q` is a keyword to search memos by content e.g. tags, title, text.
 * If no query param is given, the response will be all memos created by a requested user. If user has not created any
 memos, the response will be `[]` (empty list).
-### Example Request and Response
-
-`GET /search/memos`
 ```json
 [
   {
