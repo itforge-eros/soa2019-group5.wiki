@@ -7,7 +7,7 @@
 Users can search for their recorded memo by type any keyword they want in a search field as shown by figure above.
 ### Example Request and Response
 
-`GET /search/memos` Optional query param: `q` is a keyword to search memos by content e.g. tags, title, text.
+`GET /search/memos/<query keyword>` Optional query path param: `<query keyword>` is a keyword to search memos by content e.g. tags, title, text.
 * If no query param is given, the response will be all memos created by a requested user. If user has not created any
 memos, the response will be `[]` (empty list).
 ```json
@@ -39,7 +39,7 @@ memos, the response will be `[]` (empty list).
 ]
 ```
 
-`GET /search/memos?q=deep`
+`GET /search/memos/deep`
 ```json
   {
     "id": "d3195cc1-db5b-415d-8526-fcfed80850dd",
