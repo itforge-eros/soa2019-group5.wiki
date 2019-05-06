@@ -8,17 +8,9 @@
 
 # Features
 - Transcribe speech to text in real time.
-- Extract or summarise only important content from each lecture (NLP).
-- Export to Word and PDF documents.
 - Support lecture tags.
-- Support sharing via links.
 - User can access lectures content across the web.
 
 # Core features
 - Convert lecturer's speech to text.
-- Export to both Word (.docx) and PDF documents.
-
-# Extra features
-- Record videos 📹
-- Search video frames with keywords 🎞
 
