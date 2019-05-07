@@ -11,6 +11,3 @@
 - Support lecture tags.
 - User can access lectures content across the web.
 
-# Core features
-- Convert lecturer's speech to text.
-
